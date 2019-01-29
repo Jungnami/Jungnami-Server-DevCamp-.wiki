@@ -8,7 +8,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
 | Vote | 3400 |
 
 * Auth
-  * 로그인
+  * 로그인 (카카오톡, 네이버)
   * 토큰 재발급
   * 마이페이지
 
