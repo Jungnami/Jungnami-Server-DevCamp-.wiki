@@ -20,4 +20,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
   * 투표 결과 빌드
 
 
+#### [공통에러](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EA%B3%B5%ED%86%B5-%EC%97%90%EB%9F%AC)
+
+
 
