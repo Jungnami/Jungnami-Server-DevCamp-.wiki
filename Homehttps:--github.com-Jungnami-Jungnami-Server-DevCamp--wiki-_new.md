@@ -14,7 +14,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
   * 마이페이지
 
 * PMS
-  * 의원 목록 순위대로 출력 (정당별, 지역별 + 전체)
+  * 의원 목록 순위대로 출력 (정당별, 지역별)
   * 의원 상세 정보 확인
   * 의원 상세 정보 댓글 작성
   * 의원 상세 정보 댓글 수정 및 삭제
@@ -25,6 +25,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
   * 투표하기
   * 투표 결과 받아오기
   * 투표 결과 빌드
+  * 의원 목록 순위대로 출력 (전체)
 
 * CMS
   * 댓글 작성
