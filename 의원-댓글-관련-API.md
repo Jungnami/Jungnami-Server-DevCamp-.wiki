@@ -1,8 +1,11 @@
 #### URL
 
 [GET] ~/comment/:legi_id
+
 [POST] ~/comment
+
 [PUT] ~/comment
+
 [DELETE] ~/comment/:comment_idx
 
 | 메소드 | 파라미터명    | 설명             |
@@ -14,8 +17,11 @@
 
 #### 예시 URL
 [GET] ~/comment/100014
+
 [POST] ~/comment
+
 [PUT] ~/comment
+
 [DELETE] ~/comment/5
 
 #### 응답예시
