@@ -25,7 +25,7 @@
 [DELETE] ~/comment/5
 
 #### 응답예시
-##### GET
+##### [GET]
 ````json
 {
     "status": 3200,
@@ -42,7 +42,7 @@
     ]
 }
 ````
-#####[POST]
+##### [POST]
 ````json
 {
     "status": 3201,
@@ -50,7 +50,7 @@
     "message": "댓글 작성 성공"
 }
 ````
-#####[PUT]
+##### [PUT]
 ````json
 {
     "status": 3201,
@@ -58,7 +58,7 @@
     "message": "댓글 작성 성공"
 }
 ````
-#####[DELETE]
+##### [DELETE]
 ````json
 {
     "status": 3201,
