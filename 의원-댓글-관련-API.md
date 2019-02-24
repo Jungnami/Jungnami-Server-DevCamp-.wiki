@@ -68,15 +68,7 @@
 ````
 
 
-####ERROR 
-````json
-{
-    "status": 4604,
-    "success": false,
-    "message": "투표 결과 조회 실패",
-    "data": null
-}
-````
+#### ERROR 
 
 #### 토큰 값이 유효하지 않은 경우
 ````json
