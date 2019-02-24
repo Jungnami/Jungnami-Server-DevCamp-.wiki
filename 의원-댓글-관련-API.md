@@ -25,7 +25,7 @@
 [DELETE] ~/comment/5
 
 #### 응답예시
-#####[GET]
+##### GET
 ````json
 {
     "status": 3200,
