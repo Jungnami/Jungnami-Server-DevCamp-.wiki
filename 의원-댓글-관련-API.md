@@ -76,7 +76,7 @@
 [DELETE] ~/comment/:comment_idx
 
 #### 예시 URL
-[DELETE] ~/comment/5
+[DELETE] ~/comment
 
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
