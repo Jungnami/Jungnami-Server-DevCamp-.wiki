@@ -38,7 +38,7 @@
 | header | Content-Type  | application/json |
 | header | token         | user token       |
 | body   | legi_id       | 의원 idx          |
-| body   | comment_idx   | 댓글 idx          |
+| body   | content       | 댓글 내용          |
 
 #### 응답예시
 ````json
@@ -61,6 +61,7 @@
 | header | token         | user token       |
 | body   | comment_idx   | 댓글 idx          |
 | body   | writer        | 작성자 idx         |
+| body   | content       | 댓글 내용          |
 
 #### 응답예시
 ````json
@@ -77,6 +78,12 @@
 #### 예시 URL
 [DELETE] ~/comment/5
 
+| 메소드 | 파라미터명    | 설명             |
+| ------ | ------------- | ---------------- |
+| header | Content-Type  | application/json |
+| header | token         | user token (GET에는 필요 없음)       |
+| params | comment_idx   | 댓글 idx          |
+
 #### 응답 예시
 ````json
 {
@@ -85,16 +92,6 @@
     "message": "댓글 삭제 성공"
 }
 ````
-
-
-
-| 메소드 | 파라미터명    | 설명             |
-| ------ | ------------- | ---------------- |
-| header | Content-Type  | application/json |
-| header | token         | user token (GET에는 필요 없음)       |
-| params | legi_id       | 의원 idx          |
-| params | comment_idx   | 댓글 idx          |
-
 
 #### ERROR 
 
