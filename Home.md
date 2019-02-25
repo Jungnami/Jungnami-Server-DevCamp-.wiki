@@ -29,6 +29,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
   * [투표권 확인](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%ED%88%AC%ED%91%9C%EA%B6%8C-%ED%99%95%EC%9D%B8)
 
 * CMS
+  * [댓글 보기](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EB%B3%B4%EA%B8%B0)
   * [댓글 작성](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D)
   * [댓글 수정](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
   * [댓글 삭제](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
