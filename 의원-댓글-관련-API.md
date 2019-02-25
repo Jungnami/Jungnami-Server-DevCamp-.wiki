@@ -1,8 +1,8 @@
 #### URL
-[GET] ~/comment/:legi_id
+[GET] ~/reply/:legi_id
 
 #### 예시 URL
-[GET] ~/comment/100014
+[GET] ~/reply/100014
 
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
@@ -28,10 +28,10 @@
 ````
 
 #### URL
-[POST] ~/comment
+[POST] ~/reply
 
 #### 예시 URL
-[POST] ~/comment
+[POST] ~/reply
 
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
@@ -50,16 +50,16 @@
 ````
 
 #### URL
-[PUT] ~/comment
+[PUT] ~/reply
 
 #### 예시 URL
-[PUT] ~/comment
+[PUT] ~/reply
 
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
 | header | Content-Type  | application/json |
 | header | token         | user token       |
-| body   | comment_idx   | 댓글 idx          |
+| body   | reply_idx   | 댓글 idx          |
 | body   | writer        | 작성자 idx         |
 | body   | content       | 댓글 내용          |
 
@@ -73,16 +73,16 @@
 ````
 
 #### URL
-[DELETE] ~/comment
+[DELETE] ~/reply
 
 #### 예시 URL
-[DELETE] ~/comment
+[DELETE] ~/reply
 
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
 | header | Content-Type  | application/json |
 | header | token         | user token (GET에는 필요 없음)       |
-| body   | comment_idx   | 댓글 idx          |
+| body   | reply_idx   | 댓글 idx          |
 | body   | writer        | 작성자 idx          |
 
 #### 응답 예시
