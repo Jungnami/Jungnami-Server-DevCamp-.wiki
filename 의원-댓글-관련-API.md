@@ -73,7 +73,7 @@
 ````
 
 #### URL
-[DELETE] ~/comment/:comment_idx
+[DELETE] ~/comment
 
 #### 예시 URL
 [DELETE] ~/comment
