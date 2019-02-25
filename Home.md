@@ -10,7 +10,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
 
 * Auth
   * 소셜 로그인 (카카오톡, 네이버)
-  * 토큰 재발급
+  * [토큰 재발급](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
   * 마이페이지
 
 * PMS
