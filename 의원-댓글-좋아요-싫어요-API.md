@@ -1,15 +1,14 @@
 #### URL
-[POST] ~/like/:isLike/:comment_idx
+[POST] ~/
 
 #### 예시 URL
-[POST] ~/1/3
-
+[POST] ~/
 | 메소드 | 파라미터명    | 설명             |
 | ------ | ------------- | ---------------- |
 | header | Content-Type  | application/json |
 | header | token         | user token       |
-| params | :isLike       | 좋아요 / 싫어요     |
-| params | :comment_idx  | 댓글 idx          |
+| body   | isLike       | 좋아요 / 싫어요     |
+| body   | reply_idx  | 댓글 idx          |
 
 #### 응답예시
 ````json
