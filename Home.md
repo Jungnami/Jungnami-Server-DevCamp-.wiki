@@ -15,7 +15,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
 
 * PMS
   * [의원 목록 순위대로 출력 (정당별, 지역별)](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%A0%95%EB%8B%B9%EB%B3%84-%EC%A7%80%EC%97%AD%EB%B3%84-%EC%9D%98%EC%9B%90-%EC%88%9C%EC%9C%84-%EC%A1%B0%ED%9A%8C)
-  * [의원 상세 정보 확인]https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%9D%98%EC%9B%90-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4
+  * [의원 상세 정보 확인](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%9D%98%EC%9B%90-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4)
   * [의원 상세 정보 댓글 작성](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%9D%98%EC%9B%90-%EB%8C%93%EA%B8%80-%EA%B4%80%EB%A0%A8-API)
   * [의원 상세 정보 댓글 수정 및 삭제](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%9D%98%EC%9B%90-%EB%8C%93%EA%B8%80-%EA%B4%80%EB%A0%A8-API)
   * [의원 상세 정보 댓글 좋아요/싫어요 및 취소](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%9D%98%EC%9B%90-%EB%8C%93%EA%B8%80-%EA%B4%80%EB%A0%A8-API)
