@@ -82,7 +82,8 @@
 | ------ | ------------- | ---------------- |
 | header | Content-Type  | application/json |
 | header | token         | user token (GET에는 필요 없음)       |
-| params | comment_idx   | 댓글 idx          |
+| body   | comment_idx   | 댓글 idx          |
+| body   | writer        | 작성자 idx          |
 
 #### 응답 예시
 ````json
