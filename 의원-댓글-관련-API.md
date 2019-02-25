@@ -1,31 +1,15 @@
 #### URL
-
 [GET] ~/comment/:legi_id
-
-[POST] ~/comment
-
-[PUT] ~/comment
-
-[DELETE] ~/comment/:comment_idx
-
-| 메소드 | 파라미터명    | 설명             |
-| ------ | ------------- | ---------------- |
-| header | Content-Type  | application/json |
-| header | token         | user token (GET에는 필요 없음)       |
-| params | legi_id       | 의원 idx          |
-| params | comment_idx   | 댓글 idx          |
 
 #### 예시 URL
 [GET] ~/comment/100014
 
-[POST] ~/comment
-
-[PUT] ~/comment
-
-[DELETE] ~/comment/5
+| 메소드 | 파라미터명    | 설명             |
+| ------ | ------------- | ---------------- |
+| header | Content-Type  | application/json |
+| params | legi_id       | 의원 idx          |
 
 #### 응답예시
-##### [GET]
 ````json
 {
     "status": 3200,
@@ -42,30 +26,74 @@
     ]
 }
 ````
-##### [POST]
+
+#### URL
+[POST] ~/comment
+
+#### 예시 URL
+[POST] ~/comment
+
+| 메소드 | 파라미터명    | 설명             |
+| ------ | ------------- | ---------------- |
+| header | Content-Type  | application/json |
+| header | token         | user token       |
+| body   | legi_id       | 의원 idx          |
+| body   | comment_idx   | 댓글 idx          |
+
+#### 응답예시
 ````json
 {
     "status": 3201,
     "success": true,
-    "message": "댓글 작성 성공"
+    "message": "댓글  성공"
 }
 ````
-##### [PUT]
+
+#### URL
+[PUT] ~/comment
+
+#### 예시 URL
+[PUT] ~/comment
+
+| 메소드 | 파라미터명    | 설명             |
+| ------ | ------------- | ---------------- |
+| header | Content-Type  | application/json |
+| header | token         | user token       |
+| body   | comment_idx   | 댓글 idx          |
+| body   | writer        | 작성자 idx         |
+
+#### 응답예시
 ````json
 {
-    "status": 3201,
+    "status": 3202,
     "success": true,
-    "message": "댓글 작성 성공"
+    "message": "댓글 수정 성공"
 }
 ````
-##### [DELETE]
+
+#### URL
+[DELETE] ~/comment/:comment_idx
+
+#### 예시 URL
+[DELETE] ~/comment/5
+
+#### 응답 예시
 ````json
 {
-    "status": 3201,
+    "status": 3203,
     "success": true,
-    "message": "댓글 작성 성공"
+    "message": "댓글 삭제 성공"
 }
 ````
+
+
+
+| 메소드 | 파라미터명    | 설명             |
+| ------ | ------------- | ---------------- |
+| header | Content-Type  | application/json |
+| header | token         | user token (GET에는 필요 없음)       |
+| params | legi_id       | 의원 idx          |
+| params | comment_idx   | 댓글 idx          |
 
 
 #### ERROR 
