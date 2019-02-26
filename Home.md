@@ -33,8 +33,8 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
   * [댓글 작성](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D)
   * [댓글 수정](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
   * [댓글 삭제](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
-  * 댓글 좋아요/싫어요
-  * 댓글 좋아요/싫어요 취소
+  * [댓글 좋아요/싫어요](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%AB%EC%96%B4%EC%9A%94-%EB%93%B1%EB%A1%9D)
+  * [댓글 좋아요/싫어요 취소](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%AB%EC%96%B4%EC%9A%94-%EB%93%B1%EB%A1%9D-%EC%B7%A8%EC%86%8C)
   * 댓글 신고하기
   * 컨텐츠 탭 기사 출력 (milestone2)
 
