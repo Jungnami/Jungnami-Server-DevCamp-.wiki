@@ -9,7 +9,7 @@ Welcome to the Jungnami-Server-DevCamp- wiki!
 | Vote | 3400 |
 
 * Auth
-  * 소셜 로그인 (카카오톡, 네이버)
+  * [소셜 로그인 (카카오톡)](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8:-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1)
   * [토큰 재발급](https://github.com/Jungnami/Jungnami-Server-DevCamp-/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
   * 마이페이지
 
